@@ -1,0 +1,11 @@
+com\phantom\api\service\CategoriaService.class
+com\phantom\api\PhantomApiApplication.class
+com\phantom\api\model\Categoria.class
+com\phantom\api\model\Producto.class
+com\phantom\api\exception\GlobalExceptionHandler.class
+com\phantom\api\controller\ProductoController.class
+com\phantom\api\repository\ProductoRepository.class
+com\phantom\api\repository\CategoriaRepository.class
+com\phantom\api\controller\CategoriaController.class
+com\phantom\api\exception\RecursoNoEncontradoException.class
+com\phantom\api\service\ProductoService.class
